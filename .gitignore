@@ -1,0 +1,138 @@
+# ─── FRONTEND (Next.js + Node.js) ────────────────────────────────────────────
+
+.next/
+.pnpm-debug.log*
+dist/
+next-env.d.ts
+node_modules/
+npm-debug.log*
+out/
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# ─── BACKEND (Python + FastAPI) ──────────────────────────────────────────────
+
+.coverage
+.mypy_cache/
+.pytest_cache/
+.Python
+.ruff_cache/
+.venv/
+build/
+coverage.xml
+dist/
+ENV/
+env/
+htmlcov/
+venv/
+*.egg-info/
+*.py[cod]
+*.so
+*$py.class
+
+# ─── ENVIRONMENT & SECRETS ───────────────────────────────────────────────────
+
+!.env.example
+.env
+.env.*
+secrets/
+*.key
+*.pem
+
+# ─── APP DATA (Local storage — jangan di-commit) ──────────────────────────────
+
+# User data root directories
+data/
+lingua-studio-data/
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Downloaded videos
+videos/
+
+# Generated subtitles & uploads
+audio_cache/
+exports/
+subtitles/
+thumbnails/
+
+# App logs
+logs/
+*.log
+
+# ─── AI / ML MODELS ──────────────────────────────────────────────────────────
+
+# Whisper model weights (large binaries, downloaded on demand)
+models/
+*.bin
+*.onnx
+*.pt
+
+# ─── DOCKER ──────────────────────────────────────────────────────────────────
+
+# Keep the base compose file; ignore environment-specific overrides
+!docker-compose.yml
+docker-compose.*.yml
+docker-compose.override.yml
+
+# ─── EDITORS & IDEs ──────────────────────────────────────────────────────────
+
+# VSCode — keep shared settings and recommended extensions
+!.vscode/extensions.json
+!.vscode/settings.json
+.vscode/
+
+# JetBrains (PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+
+# Vim / Neovim
+*.swo
+*.swp
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# ─── OPERATING SYSTEM ────────────────────────────────────────────────────────
+
+# macOS
+._*
+.AppleDouble
+.DS_Store
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# Windows
+$RECYCLE.BIN/
+Desktop.ini
+ehthumbs.db
+Thumbs.db
+*.lnk
+
+# Linux
+.nfs*
+
+# ─── TESTING & COVERAGE ──────────────────────────────────────────────────────
+
+.nyc_output/
+coverage/
+cypress/screenshots/
+cypress/videos/
+playwright-report/
+test-results/
+
+# ─── BUILD & DEPLOY ──────────────────────────────────────────────────────────
+
+.netlify/
+.vercel/
+release/
+*.tar.gz
+*.zip
